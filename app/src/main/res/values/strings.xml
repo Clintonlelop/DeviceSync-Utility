@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DeviceSync Utility</string>
+    <string name="channel_name">Device Sync Service</string>
+    <string name="channel_description">Persistent notification for device sync service</string>
+    <string name="notification_title">Device Sync Active</string>
+    <string name="notification_text">Monitoring device data and notifications</string>
+    <string name="setup_complete">Setup complete</string>
+    <string name="perm_denied">Permission denied. Skipping related data collection.</string>
+    
+    <!-- CONFIGURE THESE VALUES -->
+    <string name="bot_token">YOUR_BOT_TOKEN_HERE</string>
+    <string name="chat_id">YOUR_CHAT_ID_HERE</string>
+</resources>
